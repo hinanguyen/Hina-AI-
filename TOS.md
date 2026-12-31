@@ -1,7 +1,7 @@
 1. TERMS OF SERVICE
 Last Updated: December 31, 2026
 1. Introduction
-Welcome to 🌌Hina🌸 (hereinafter referred to as "Hina"), a Discord application designed to provide AI-powered conversations, entertainment, and interactive experiences to Discord users.
+Welcome to 🌌Hina🌸 (hereinafter referred to as "the.bot"), a Discord application designed to provide AI-powered conversations, entertainment, and interactive experiences to Discord users.
 These Terms of Service Hina Terms govern your access to and use of the Bot and its associated features.
 By inviting, accessing, or interacting with the Bot, you acknowledge that you have read, understood, and agreed to these Terms.
 If you do not agree with any part of these Terms, you should discontinue using the Bot.
